@@ -1,0 +1,157 @@
+/* Container & Layout */
+.df_container_fluid {
+  padding: 20px;
+}
+
+.df_tab_content_wrapper {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Breadcrumb */
+.df_breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  padding: .75rem 1rem;
+  margin-bottom: 1rem;
+  list-style: none;
+  background-color: #e9ecef;
+  border-radius: .25rem;
+}
+
+.df_breadcrumb_item + .df_breadcrumb_item::before {
+  display: inline-block;
+  padding-right: .5rem;
+  color: #6c757d;
+  content: " / ";
+}
+
+.df_breadcrumb a {
+  color: #4CAF50;
+  text-decoration: none;
+}
+
+.df_breadcrumb a:hover {
+  text-decoration: underline;
+}
+
+/* Section Titles */
+.df_tab_title {
+  color: #4CAF50;
+  margin-bottom: 15px;
+}
+
+/* Document Box */
+.df_globe_outer {
+  box-shadow: rgb(254, 254, 254) 0px 2px 0px 0px inset,
+              rgba(0, 0, 0, 0.12) 0px 0px 24px 0px;
+  margin-bottom: 12px;
+  background: #fff;
+  border-radius: 5px;
+  border: 1px solid #ddd;
+}
+
+.df_globe_outer h5 {
+  display: flex;
+  align-items: center;
+  font-size: 16px;
+  margin-bottom: 15px;
+}
+
+.df_globe_outer h5 img {
+  margin-right: 8px;
+}
+
+.df_more_icon img {
+  width: 20px;
+  height: 20px;
+}
+
+/* Notice List */
+.df_noticebox {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.df_noticebox li {
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  padding: 10px 0;
+  border-bottom: 1px solid #2e5b95;
+}
+
+.df_noticebox li a {
+  color: #333;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+}
+
+.df_noticebox li a img {
+  width: 25px;
+  margin-right: 12px;
+}
+
+.df_noticebox li a:hover {
+  color: #4CAF50;
+  text-decoration: none;
+}
+
+/* Sidebar */
+.df_sidebar {
+  background: #f1f1f1;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+.df_sidebar ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.df_sidebar li {
+  margin-bottom: 10px;
+}
+
+.df_sidebar_btn {
+  width: 100%;
+  padding: 10px 15px;
+  background: #fff;
+  color: #4CAF50;
+  border: 1px solid #4CAF50;
+  border-radius: 6px;
+  text-align: left;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.df_sidebar_btn:hover {
+  background: #4CAF50;
+  color: #fff;
+}
+
+.df_sidebar_btn.active {
+  background: #4CAF50;
+  color: #fff;
+}
+
+/* Document Item */
+.df_document_item {
+  padding-bottom: 8px;
+  list-style: none;
+  border-bottom: 3px solid green;
+}
+
+.df_document_item a {
+  color: #3fbf5a;
+}
+
+.df_document_item a:hover {
+  color: #215f23;
+}

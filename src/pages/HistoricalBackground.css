@@ -1,0 +1,33 @@
+.content-container {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background-color: #fff;
+  border-radius: 6px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  line-height: 1.6;
+  font-family: Arial, sans-serif;
+}
+a{
+    text-decoration: none;
+}
+.content-container h2 {
+  background-color: #12670c;
+  color: #fff;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+}
+
+.breadcrumb {
+  margin: 1rem 0;
+  font-size: 0.9rem;
+}
+
+.breadcrumb a {
+  color: #12670c;
+  text-decoration: none;
+}
+
+.breadcrumb a:hover {
+  color: #198a11;
+}

@@ -1,0 +1,125 @@
+/* Main Footer */
+.footer {
+    background: #044c31; /* match the dark blue-green color in image */
+    color: #fff;
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+
+/* Footer inner container border */
+.footer-inner {
+    border: 1px solid rgba(255,255,255,0.08);
+}
+
+/* Footer Logo */
+.footer-logo-img {
+    width: 100px;
+    border: 2px solid #4CAF50;
+    border-radius: 15px;
+    padding: 6px;
+    background-color: #fff;
+    box-shadow: 0 6px 12px rgba(76,175,80,0.3), 0 0 10px rgba(76,175,80,0.4);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.footer-logo:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 16px rgba(76,175,80,0.4), 0 0 15px rgba(76,175,80,0.5);
+}
+
+/* Footer description text */
+.footer-desc {
+    margin-top: 15px;
+    color: #fff;
+    font-size: 14px;
+    text-align: justify;
+}
+
+/* Footer Headings */
+.footer-item h4 {
+    font-size: 18px;
+    color: #fff;
+    margin-bottom: 20px;
+}
+
+/* Footer Links */
+.footer-item a {
+    display: block;
+    color: #fff;
+    margin-bottom: 10px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-item a i {
+    margin-right: 5px;
+}
+
+.footer-item a:hover {
+    color: #23b792;
+}
+
+/* Contact Info */
+.contact-info p {
+    margin-bottom: 10px;
+}
+
+.contact-info i {
+    margin-right: 8px;
+    color: #45caa2;
+}
+
+/* Social Icons */
+.social-icons a {
+    display: inline-block;
+    width: 35px;
+    height: 35px;
+    margin-right: 8px;
+    border-radius: 50%;
+    background-color: #18a974;
+    color: #fff;
+    text-align: center;
+    line-height: 35px;
+    transition: all 0.3s;
+}
+
+.social-icons a:hover {
+    background-color: #fff;
+    color: #4CAF50;
+    transform: translateY(-3px);
+}
+
+/* Copyright Footer */
+.copyright {
+    background: #111;
+    color: #ccc;
+    font-size: 14px;
+    padding: 15px 0;
+}
+
+.footer-bottom-logo {
+    width: 250px;
+}
+.social-icons{
+  color: #fff;
+}
+/* Responsive Adjustments */
+@media(max-width: 991px) {
+    .footer-item {
+        margin-bottom: 30px;
+    }
+    .footer-logo {
+        margin-bottom: 15px;
+    }
+}
+.footer-container {
+     padding: 15px;
+    display: flex;
+    width: 1200px;
+    margin: 0 auto;
+    justify-content: space-between;
+}
+.admin-login {
+    color: #000;
+    font-weightn: 600;
+}

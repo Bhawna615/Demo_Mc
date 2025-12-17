@@ -1,0 +1,246 @@
+/* ===============================
+   SMART CITY – GLOBAL LAYOUT
+================================= */
+
+.smartcity_container {
+  width: 100%;
+  padding: 30px 20px;
+  background: #f5f8a8;
+}
+
+/* SECTION TITLES */
+.section_title {
+  margin-bottom: 15px;
+  color: #1a3e1c;
+  text-align: center;
+}
+
+/* NOTE TEXT */
+.note_text {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 20px;
+}
+
+/* ===============================
+   SERVICE CARDS
+================================= */
+
+.service_card {
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  transition: all 0.3s ease;
+  display: flex;
+  width: 97%;
+  margin-bottom: 20px;
+  align-items: center;
+  padding: 20px;
+}
+
+.service_card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+.service_img {
+  width: 400px;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.service_info {
+  padding: 15px;
+}
+
+.service_header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.service_title {
+  color: #2f8b34;
+}
+
+.status_badge {
+  font-size: 12px;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 20px;
+  text-transform: uppercase;
+}
+
+.status_operational {
+  background: #e5f7e8;
+  color: #3c8f48;
+}
+
+.status_active {
+  background: #fff4e5;
+  color: #d78a00;
+}
+
+.status_ongoing {
+  background: #e6f0ff;
+  color: #1a73e8;
+}
+
+.status_normal {
+  background: #f0f0f0;
+  color: #555;
+}
+
+.status_open {
+  background: #dff5ff;
+  color: #0097a7;
+}
+
+.service_desc {
+  font-size: 25px;
+  color: #f9ab03;
+  margin-top: 6px;
+  font-style: italic;
+}
+
+/* ===============================
+   EVENTS BOX
+================================= */
+
+.events_box {
+  margin-top: 30px;
+}
+
+.events_title {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: #2c3e50;
+}
+
+.events_list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.event_item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.event_name {
+  font-weight: 600;
+  font-size: 15px;
+}
+
+.event_location {
+  font-size: 13px;
+  color: #777;
+}
+
+.event_date {
+  font-size: 13px;
+  color: #999;
+}
+
+/* ===============================
+   SIDEBAR AREA
+================================= */
+
+.sidebar_area {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+/* CONTACTS */
+.contacts_box {
+  background: #fff;
+  border-radius: 12px;
+  padding: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.contacts_title {
+  font-size: 25px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.contacts_list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.contact_item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.contact_icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: #4CAF50;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.contact_info {
+  flex: 1;
+}
+
+.contact_name {
+  font-weight: 600;
+  font-size: 22px;
+  color: #1a1a1a;
+}
+
+.contact_details {
+  font-size: 13px;
+  color: #777;
+}
+
+.contact_call {
+  font-size: 13px;
+  color: #4CAF50;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.2s;
+}
+
+.contact_call:hover {
+  text-decoration: underline;
+}
+
+/* ===============================
+   RESPONSIVE GRID
+================================= */
+
+@media (max-width: 1024px) {
+  main {
+    grid-template-columns: 1fr !important;
+  }
+
+  .service_card {
+    flex-direction: column;
+  }
+
+  .service_img {
+    height: 180px;
+  }
+}

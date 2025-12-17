@@ -1,0 +1,142 @@
+/* ===========================
+ DOCUMENTS PAGE - UNIQUE CSS
+=========================== */
+
+/* Container */
+.docs_container {
+  padding: 20px;
+}
+
+.docs_tab_wrapper {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Breadcrumb */
+.docs_breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  padding: .75rem 1rem;
+  margin-bottom: 1rem;
+  list-style: none;
+  background-color: #e9ecef;
+  border-radius: .25rem;
+}
+
+.docs_breadcrumb_item + .docs_breadcrumb_item::before {
+  content: " / ";
+  padding-right: .5rem;
+  color: #6c757d;
+}
+
+.docs_breadcrumb a {
+  color: #4CAF50;
+  text-decoration: none;
+}
+
+.docs_breadcrumb a:hover {
+  text-decoration: underline;
+}
+
+/* Section Titles */
+.docs_section_title {
+  color: #4CAF50;
+  margin-bottom: 15px;
+}
+
+/* Document Box */
+.docs_box_outer {
+  box-shadow: rgb(255, 255, 255) 0px 2px 0px inset, rgba(0, 0, 0, 0.12) 0px 0px 24px;
+  margin-bottom: 12px;
+  background: #fff;
+  border-radius: 5px;
+  border: 1px solid #ddd;
+}
+
+.docs_box_outer h5 {
+  display: flex;
+  align-items: center;
+  font-size: 16px;
+  margin-bottom: 15px;
+}
+
+.docs_box_outer h5 img {
+  margin-right: 8px;
+}
+
+.docs_box_outer .docs_more_icon img {
+  width: 20px;
+  height: 20px;
+}
+
+/* PDF Document List */
+.docs_list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.docs_list li {
+  padding: 10px 0;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid #2e5b95;
+}
+
+.docs_list li a {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  color: #333;
+}
+
+.docs_list li a img {
+  width: 25px;
+  margin-right: 12px;
+}
+
+.docs_list li a:hover {
+  color: #4CAF50;
+}
+
+/* Right Sidebar */
+.docs_sidebar {
+  background: #f1f1f1;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+.docs_sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.docs_sidebar li {
+  margin-bottom: 10px;
+}
+
+.docs_sidebar_link {
+  display: block;
+  width: 100%;
+  padding: 10px 15px;
+  background: #fff;
+  color: #4CAF50;
+  border: 1px solid #4CAF50;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.docs_sidebar_link:hover {
+  background: #4CAF50;
+  color: #fff;
+}
+
+.docs_sidebar_link.active {
+  background: #4CAF50;
+  color: #fff;
+}

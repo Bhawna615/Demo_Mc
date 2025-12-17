@@ -1,0 +1,216 @@
+/* ===============================
+   NEW CLASS NAMES (SAFE VERSION)
+   =============================== */
+
+/* Container & Layout */
+.contact_container_wrap {
+  padding: 20px;
+}
+
+.contact_tab_content {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Breadcrumb */
+.contact_breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  padding: .75rem 1rem;
+  margin-bottom: 1rem;
+  list-style: none;
+  background-color: #e9ecef;
+  border-radius: .25rem;
+}
+
+.contact_breadcrumb-item + .contact_breadcrumb-item::before {
+  display: inline-block;
+  padding-right: .5rem;
+  color: #6c757d;
+  content: " / ";
+}
+
+.contact_breadcrumb a {
+  color: #4CAF50;
+  text-decoration: none;
+}
+
+.contact_breadcrumb a:hover {
+  text-decoration: underline;
+}
+
+/* Tab Content Titles */
+.contact_tab_heading h2 {
+  color: #4CAF50;
+  margin-bottom: 15px;
+}
+
+/* Document Box */
+.contact_doc_box {
+  box-shadow: rgb(254, 254, 254) 0px 2px 0px 0px inset,
+              rgba(0, 0, 0, 0.12) 0px 0px 24px 0px;
+  margin-bottom: 12px;
+  background: #fff;
+  border-radius: 5px;
+  border: 1px solid #ddd;
+}
+
+.contact_doc_box h5 {
+  display: flex;
+  align-items: center;
+  font-size: 16px;
+  margin-bottom: 15px;
+}
+
+.contact_doc_box h5 img {
+  margin-right: 8px;
+}
+
+.contact_doc_box .doc_more a img {
+  width: 20px;
+  height: 20px;
+}
+
+/* Notice List */
+.contact_notice_list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.contact_notice_list li {
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+}
+
+.contact_notice_list li a {
+  color: #333;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+}
+
+.contact_notice_list li a img {
+  width: 20px;
+  height: 20px;
+  margin-right: 8px;
+}
+
+.contact_notice_list li a:hover {
+  color: #4CAF50;
+  text-decoration: underline;
+}
+
+/* Sidebar / Tabs */
+.contact_sidebar {
+  background: #f1f1f1;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+.contact_sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.contact_sidebar li {
+  margin-bottom: 10px;
+}
+
+.contact_sidebar_btn {
+  display: block;
+  width: 100%;
+  padding: 10px 15px;
+  background: #fff;
+  color: #4CAF50;
+  border: 1px solid #4CAF50;
+  border-radius: 6px;
+  text-align: left;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.contact_sidebar_btn:hover {
+  background: #4CAF50;
+  color: #fff;
+}
+
+.contact_sidebar_btn.active {
+  background: #4CAF50;
+  color: #fff;
+}
+
+/* Document List (PDF Style) */
+.contact_notice_list li {
+  display: flex;
+  align-items: center;
+  padding: 10px 0;
+  border-bottom: 1px solid #2e5b95;
+}
+
+.contact_notice_list li a img {
+  width: 25px;
+  margin-right: 12px;
+}
+
+.contact_notice_list li a span {
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.contact_notice_list li a:hover {
+  color: #4CAF50;
+  text-decoration: none;
+}
+
+.contact_doc_item {
+  padding-bottom: 8px;
+  list-style: none;
+  border-bottom: 3px solid green;
+}
+
+.contact_doc_item a {
+  color: #3fbf5a;
+}
+
+.contact_doc_item a:hover {
+  color: #215f23;
+}
+.row {
+  display: flex;
+  margin-right: -15px;
+  margin-left: -15px;
+}
+
+.colo-1,
+.col-2,
+.col-3,
+.col-4,
+.col-5,
+.col-6,
+.col-7,
+.col-8,
+.col-9,
+.col-10,
+.col-11,
+.col-12 {
+  padding: 0 15px;
+}
+
+.col-1 { width: 8.33%; }
+.col-2 { width: 16.66%; }
+.col-3 { width: 25%; }
+.col-4 { width: 33.33%; }
+.col-5 { width: 41.66%; }
+.col-6 { width: 50%; }
+.col-7 { width: 58.33%; }
+.col-8 { width: 66.66%; }
+.col-9 { width: 75%; }
+.col-10 { width: 83.33%; }
+.col-11 { width: 91.66%; }
+.col-12 { width: 100%; }

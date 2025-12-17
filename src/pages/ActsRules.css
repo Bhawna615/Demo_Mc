@@ -1,0 +1,187 @@
+/* Container & Layout */
+.container_fluid {
+  padding: 20px;
+}
+
+.tab-content.project {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Breadcrumb */
+.breadcrumb {
+    display: -ms-flexbox;
+    display: flex;
+    -ms-flex-wrap: wrap;
+    flex-wrap: wrap;
+    padding: .75rem 1rem;
+    margin-bottom: 1rem;
+    list-style: none;
+    background-color: #e9ecef;
+    border-radius: .25rem;
+}
+.breadcrumb-item+.breadcrumb-item::before {
+    display: inline-block;
+    padding-right: .5rem;
+    color: #6c757d;
+    content: " / ";
+}
+.breadcrumb a {
+  color: #4CAF50;
+  text-decoration: none;
+}
+
+.breadcrumb a:hover {
+  text-decoration: underline;
+}
+
+/* Tab Content Titles */
+.tab_content h2 {
+  color: #4CAF50;
+  margin-bottom: 15px;
+}
+
+/* Document Box */
+.globe_outer {
+    box-shadow: rgb(254, 254, 254) 0px 2px 0px 0px inset, rgba(0, 0, 0, 0.12) 0px 0px 24px 0px;
+    margin-bottom: 12px;
+    background: rgb(255, 255, 255);
+    border-radius: 5px;
+    border-width: 1px;
+    border-style: solid;
+    border-color: rgb(221, 221, 221);
+    border-image: initial;
+}
+
+.globe_outer.document h5 {
+  display: flex;
+  align-items: center;
+  font-size: 16px;
+  margin-bottom: 15px;
+}
+
+.globe_outer.document h5 img {
+  margin-right: 8px;
+}
+
+.globe_outer.document .more a img {
+  width: 20px;
+  height: 20px;
+}
+
+/* Notice List */
+.noticebox {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.noticebox li {
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+}
+
+.noticebox li a {
+  color: #333;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+}
+
+.noticebox li a img {
+  width: 20px;
+  height: 20px;
+  margin-right: 8px;
+}
+
+.noticebox li a:hover {
+  color: #4CAF50;
+  text-decoration: underline;
+}
+
+/* Sidebar / Tabs */
+.navigation.catogery_top {
+  background: #f1f1f1;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+.navigation.catogery_top ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.navigation.catogery_top li {
+  margin-bottom: 10px;
+}
+
+.liproject {
+  display: block;
+  width: 100%;
+  padding: 10px 15px;
+  background: #fff;
+  color: #4CAF50;
+  border: 1px solid #4CAF50;
+  border-radius: 6px;
+  text-align: left;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.liproject:hover {
+  background: #4CAF50;
+  color: #fff;
+}
+
+.liproject.active {
+  background: #4CAF50;
+  color: #fff;
+}
+/* Documents List - PDF style like screenshot */
+.noticebox li {
+  display: flex;
+  align-items: center;
+  padding: 10px 0;
+  border-bottom: 1px solid #2e5b95; /* horizontal line between documents */
+}
+
+.noticebox li a {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  color: #333;
+}
+
+.noticebox li a img {
+  width: 25px; /* PDF icon size */
+  margin-right: 12px;
+}
+
+.noticebox li a span {
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* Optional: hover effect */
+.noticebox li a:hover {
+  color: #4CAF50;
+  text-decoration: none;
+}
+
+.document-list-item{
+    
+    padding-bottom: 8px;
+    list-style: none;
+    border-bottom: 3px solid green;
+}
+.document-list-item a{
+    color: #3fbf5a;
+}
+.document-list-item a:hover{
+    color: #215f23;
+}
